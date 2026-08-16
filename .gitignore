@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+data/*.pkl
+data/signals.json
+data/positions.json
+data/scan.log
+data/effectiveness/
+data/market_index_10y.json
